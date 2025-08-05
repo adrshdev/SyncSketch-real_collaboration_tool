@@ -1,0 +1,29 @@
+body, html, #root{
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.drawing-canvas{
+  background-color: #fff;
+  width: 100%;
+  height: calc(100vh - 50px);
+  display: block;
+}
+
+.toolbar{
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  background-color: #f0f0f0;
+  border-bottom: 1px solid #ccc;
+  gap: 12px;
+}
+
+.toolbar label{
+  font-size: 14px;
+}
+
+.toolbar input[type="range"]{
+  width: 100px;
+}
